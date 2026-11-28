@@ -1,0 +1,274 @@
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heartbeat {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.25);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes glowShift {
+  0% {
+    text-shadow:
+      0 0 12px #000000,
+      0 0 22px #2b0707;
+  }
+  50% {
+    text-shadow:
+      0 0 16px #601010,
+      0 0 26px #801515;
+  }
+  100% {
+    text-shadow:
+      0 0 12px #000000,
+      0 0 22px #2b0707;
+  }
+}
+
+body {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  margin: 0;
+  background: linear-gradient(180deg, #000000, #2c2c2c);
+  color: #f0f0f0;
+  line-height: 1.6;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+header {
+  font-family: "Playfair Display", Georgia, serif;
+  background: linear-gradient(
+    135deg,
+    #3b0510,
+    #7c091c,
+    #b8102d,
+    #7c091c,
+    #3b0510
+  );
+  color: #ffffff;
+  padding: 40px 24px;
+  text-align: center;
+  border-bottom: 3px solid #c11230;
+  position: relative;
+  overflow: hidden;
+}
+
+/* CURTAIN DESIGN ON HEADER */
+header::before,
+header::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 18%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(20, 0, 0, 0.55), transparent);
+}
+header::before {
+  left: 0;
+  background: linear-gradient(90deg, rgba(20, 0, 0, 0.55), transparent);
+}
+header::after {
+  right: 0;
+  background: linear-gradient(-90deg, rgba(20, 0, 0, 0.55), transparent);
+}
+
+.portal-header {
+  font-family: "Great Vibes", cursive;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  color: #ffffff;
+  margin: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.portal-tagline {
+  font-style: italic;
+  color: #f8c6cc;
+  margin: 0;
+  letter-spacing: 1px;
+  position: relative;
+  z-index: 2;
+}
+
+.heart {
+  font-size: 70px;
+  color: #ff1a40;
+  margin: 8px 0;
+  animation:
+    heartbeat 1.2s infinite ease-in-out,
+    glowShift 2.2s infinite ease-in-out;
+  position: relative;
+  z-index: 2;
+}
+
+nav {
+  background-color: #1f1f1f;
+  padding: 14px 24px;
+  text-align: center;
+  border-bottom: 2px solid #9e0b24;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: #e0e0e0;
+  text-decoration: none;
+  margin: 0 18px;
+  font-size: 1.05rem;
+  padding: 6px 4px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #c11230;
+  transition: width 0.3s ease;
+}
+
+nav a:hover {
+  color: #ff6b7f;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+main {
+  width: 85%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+section,
+aside {
+  background: linear-gradient(135deg, #25181b, #352227);
+  padding: 28px;
+  margin-bottom: 24px;
+  border-radius: 8px;
+  border: 1px solid #9e0b24;
+  box-shadow: 0 4px 12px rgba(158, 11, 36, 0.15);
+}
+
+.fancy-heading {
+  font-family: "Great Vibes", cursive;
+  color: #7b3f00;
+  text-align: center;
+  font-size: 2.4rem;
+  margin-top: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+caption {
+  margin-bottom: 12px;
+  font-weight: bold;
+  text-align: left;
+}
+
+th,
+td {
+  border: 1px solid #555555;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background: linear-gradient(135deg, #9e0b24 0%, #c11230 100%);
+  color: #ffffff;
+}
+
+form {
+  max-width: 550px;
+}
+
+label {
+  display: block;
+  margin-bottom: 9px;
+  margin-top: 18px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #777777;
+  border-radius: 5px;
+  background-color: #333333;
+  color: white;
+  box-sizing: border-box;
+  transition: border 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border: 1px solid #c11230;
+  box-shadow: 0 0 8px #9e0b24;
+}
+
+.radio-group,
+.checkbox-group {
+  margin: 15px 0;
+}
+
+button {
+  background: linear-gradient(135deg, #9e0b24 0%, #c11230 100%);
+  color: #ffffff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-family: "Playfair Display", serif;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #bbbbbb;
+}
+
+@media screen and (max-width: 600px) {
+  main {
+    width: 94%;
+  }
+  nav a {
+    display: inline-block;
+    margin: 7px;
+  }
+}

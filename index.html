@@ -1,0 +1,205 @@
+<!doctype html>
+<html>
+  <head>
+    <title>ReinIT Support Portal</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond&family=Great+Vibes&family=Playfair+Display&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <h1 class="portal-header">ReinIT Support Portal</h1>
+      <div class="heart">❤</div>
+      <p class="portal-tagline">
+        Submit your IT concerns and view sample support tickets
+      </p>
+    </header>
+
+    <nav>
+      <a href="#ticketform">Submit Ticket</a>
+      <a href="#ticketlist">Sample Support Tickets</a>
+      <a href="#announcement">Announcement</a>
+    </nav>
+
+    <main>
+      <section id="announcement">
+        <h2 class="fancy-heading">Important Reminder</h2>
+        <p>
+          Please fill out all required fields completely before submitting your
+          IT support ticket.
+        </p>
+      </section>
+
+      <section id="ticketform">
+        <h2 class="fancy-heading">Submit New IT Support Ticket</h2>
+        <form>
+          <label for="employee-id">Employee ID *</label>
+          <input
+            type="text"
+            id="employee-id"
+            name="employee-id"
+            placeholder="Enter your Employee ID"
+            required
+          />
+
+          <label for="full-name">Full Name *</label>
+          <input
+            type="text"
+            id="full-name"
+            name="full-name"
+            placeholder="Enter your full name"
+            required
+          />
+
+          <label for="company-email">Company Email *</label>
+          <input
+            type="email"
+            id="company-email"
+            name="company-email"
+            placeholder="yourname@company.com"
+            required
+          />
+
+          <label for="department">Department *</label>
+          <select id="department" name="department" required>
+            <option value="">Select your department</option>
+            <option value="it">IT Department</option>
+            <option value="finance">Finance Department</option>
+            <option value="hr">Human Resources</option>
+            <option value="operations">Operations</option>
+          </select>
+
+          <label for="issue-category">Issue Category *</label>
+          <select id="issue-category" name="issue-category" required>
+            <option value="">Select issue category</option>
+            <option value="hardware">Hardware Problem</option>
+            <option value="software">Software Problem</option>
+            <option value="network">Network / Internet</option>
+            <option value="account">Account Access</option>
+          </select>
+
+          <label>Priority Level *</label>
+          <div class="radio-group">
+            <input
+              type="radio"
+              id="priority-low"
+              name="priority"
+              value="low"
+              required
+            />
+            <label for="priority-low">Low</label>
+
+            <input
+              type="radio"
+              id="priority-medium"
+              name="priority"
+              value="medium"
+            />
+            <label for="priority-medium">Medium</label>
+
+            <input
+              type="radio"
+              id="priority-high"
+              name="priority"
+              value="high"
+            />
+            <label for="priority-high">High</label>
+          </div>
+
+          <label for="date-reported">Date Reported *</label>
+          <input type="date" id="date-reported" name="date-reported" required />
+
+          <label for="issue-description">Issue Description *</label>
+          <textarea
+            id="issue-description"
+            name="issue-description"
+            rows="5"
+            placeholder="Describe your IT concern in detail"
+            required
+          ></textarea>
+
+          <label for="file-attachment"
+            >Attach Screenshot / Supporting File</label
+          >
+          <input
+            type="file"
+            id="file-attachment"
+            name="file-attachment"
+            accept=".jpg,.png,.pdf"
+          />
+
+          <div class="checkbox-group">
+            <input
+              type="checkbox"
+              id="confirmation"
+              name="confirmation"
+              required
+            />
+            <label for="confirmation"
+              >I confirm that all information I have provided is true and
+              accurate *</label
+            >
+          </div>
+
+          <button type="submit">Submit Support Ticket</button>
+        </form>
+      </section>
+
+      <section id="ticketlist">
+        <h2 class="fancy-heading">Sample Support Tickets</h2>
+        <table>
+          <caption>
+            List of Previously Submitted Sample IT Tickets
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Ticket ID</th>
+              <th scope="col">Issue Category</th>
+              <th scope="col">Priority</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>TKT-001</td>
+              <td>Hardware Problem</td>
+              <td>High</td>
+              <td>In Progress</td>
+            </tr>
+            <tr>
+              <td>TKT-002</td>
+              <td>Network / Internet</td>
+              <td>Medium</td>
+              <td>Pending</td>
+            </tr>
+            <tr>
+              <td>TKT-003</td>
+              <td>Software Problem</td>
+              <td>Low</td>
+              <td>Resolved</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <aside>
+        <h2 class="fancy-heading">Quick Tip</h2>
+        <p>
+          Attaching screenshots will greatly help the IT support team resolve
+          your issue much faster!, shoe some love and support in my work by
+          giving any suggestionsand ideas. I have. My name is Rienchell Mhey V.
+          Largo and thank you for using the ReinIT Support Portal.
+        </p>
+        <div class="heart">❤ ❤ ❤</div>
+      </aside>
+
+      <footer>
+        <p>© 2026 ReinIT Support Portal. All Rights Reserved.</p>
+      </footer>
+    </main>
+  </body>
+</html>
